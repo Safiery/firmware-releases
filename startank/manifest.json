@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "channel": "production",
+  "products": [
+    {
+      "product": "star-tank",
+      "releases": [
+        {
+          "variant": "water",
+          "version": "2.0.1",
+          "releaseNotes": "Standard water firmware.",
+          "url": "https://raw.githubusercontent.com/Safiery/firmware-releases/main/startank/StarTankWaterOTA.zip",
+          "sha256": "4f3803a4cc8aa79ef0897d2716608167488a47056a76077a71d9f5734fe07aec",
+          "sizeBytes": 367904,
+          "imageSizeBytes": 367036,
+          "mcubootName": "StarTank",
+          "hardwareRevisions": [
+            "*"
+          ],
+          "versionVerifiable": false,
+          "mcubootVersion": "0.0.0+0",
+          "loadAddress": 49664,
+          "board": "Star Tank",
+          "soc": "nRF52840_QIAA",
+          "imageMode": "confirmOnly",
+          "minBatteryVolts": 2.8,
+          "mandatory": false
+        },
+        {
+          "variant": "fuel",
+          "version": "2.0.1",
+          "releaseNotes": "Fuel firmware.",
+          "url": "https://raw.githubusercontent.com/Safiery/firmware-releases/main/startank/StarTankFuelOTA.zip",
+          "sha256": "9f0ee3dbf7249558b8aaf7946d387226757444aec175e2a0493f200832c3c970",
+          "sizeBytes": 368011,
+          "imageSizeBytes": 367132,
+          "mcubootName": "StarTankFuel1",
+          "hardwareRevisions": [
+            "*"
+          ],
+          "versionVerifiable": false,
+          "mcubootVersion": "0.0.0+0",
+          "loadAddress": 49664,
+          "board": "Star Tank",
+          "soc": "nRF52840_QIAA",
+          "imageMode": "confirmOnly",
+          "minBatteryVolts": 2.8,
+          "mandatory": false
+        },
+        {
+          "variant": "water-extended",
+          "version": "1.0.0",
+          "releaseNotes": "Water firmware with a measurement range of up to 7 m. Uses more battery than standard water firmware.",
+          "url": "https://raw.githubusercontent.com/Safiery/firmware-releases/main/startank/StarTankWater7mOTA.zip",
+          "sha256": "9286ac8c3efd40459160a67f1e88ff9320a8b75ce01468540280afef7b29ad77",
+          "sizeBytes": 351090,
+          "imageSizeBytes": 350312,
+          "mcubootName": "StarTank",
+          "hardwareRevisions": [
+            "*"
+          ],
+          "versionVerifiable": false,
+          "mcubootVersion": "0.0.0+0",
+          "loadAddress": 49664,
+          "board": "Star Tank",
+          "soc": "nRF52840_QIAA",
+          "imageMode": "confirmOnly",
+          "minBatteryVolts": 2.8,
+          "mandatory": false
+        }
+      ]
+    }
+  ]
+}
