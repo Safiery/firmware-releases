@@ -47,27 +47,6 @@
           "imageMode": "confirmOnly",
           "minBatteryVolts": 2.8,
           "mandatory": false
-        },
-        {
-          "variant": "water-extended",
-          "version": "1.0.0",
-          "releaseNotes": "Water firmware with a measurement range of up to 7 m. Uses more battery than standard water firmware.",
-          "url": "https://raw.githubusercontent.com/Safiery/firmware-releases/main/startank/StarTankWater7mOTA.zip",
-          "sha256": "9286ac8c3efd40459160a67f1e88ff9320a8b75ce01468540280afef7b29ad77",
-          "sizeBytes": 351090,
-          "imageSizeBytes": 350312,
-          "mcubootName": "StarTank",
-          "hardwareRevisions": [
-            "*"
-          ],
-          "versionVerifiable": false,
-          "mcubootVersion": "0.0.0+0",
-          "loadAddress": 49664,
-          "board": "Star Tank",
-          "soc": "nRF52840_QIAA",
-          "imageMode": "confirmOnly",
-          "minBatteryVolts": 2.8,
-          "mandatory": false
         }
       ]
     }
